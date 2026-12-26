@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mogurla Devender | Full Stack &amp; Python Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Mogurla Devender — Full Stack Developer and Python Developer specializing in Flask, React.js, MySQL, and REST APIs. View projects, skills, internship experience, and education."
+  />
+  <meta name="theme-color" content="#090d16" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Mogurla Devender | Full Stack & Python Developer" />
+  <meta property="og:description" content="Full Stack Developer building web applications with Python, Flask, React.js, MySQL, and REST APIs." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient Background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Mogurla Devender Home">
+        <span class="brand-mark">MD</span>
+        <span class="brand-text">
+          <span class="brand-name">Devender</span>
+          <span class="brand-role">Full Stack Developer</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#background" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle color theme"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="btn btn-secondary btn-sm nav-resume" data-open-resume>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+          Resume
+        </button>
+
+        <a href="mailto:devender8008277974@gmail.com?subject=Full%20Stack%20%2F%20Python%20Developer%20Opportunity" class="btn btn-primary btn-sm nav-hire">
+          Hire Me
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="mobile-menu-inner">
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#background" class="mobile-link">Education &amp; Certifications</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <div class="mobile-menu-actions">
+          <button type="button" class="btn btn-secondary" data-open-resume>View Resume</button>
+          <a href="mailto:devender8008277974@gmail.com?subject=Opportunity%20for%20Devender" class="btn btn-primary">Hire Me</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero section-padding">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Full Stack &amp; Python Developer Roles
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="gradient-text">Mogurla Devender</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Full Stack Developer &middot; Python Developer
+          </p>
+
+          <p class="hero-bio">
+            Computer Science graduate and active Python Full Stack Intern at <strong>Codegnan</strong>.
+            I build reliable web applications with <strong>Python, Flask, React.js, MySQL, and REST APIs</strong>
+            &mdash; from clean user interfaces to database-backed business workflows.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" data-open-resume>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Resume / CV
+            </button>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/DevenderMogurla" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55v-1.92c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+              </svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/devender-mogurla-901163416/" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/>
+              </svg>
+              LinkedIn
+            </a>
+            <a href="https://leetcode.com/u/Devender1/" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+              LeetCode
+            </a>
+            <button type="button" class="social-pill" id="copyEmailHero" data-copy="devender8008277974@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              Copy Email
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Developer Card -->
+        <div class="hero-visual">
+          <div class="code-card">
+            <div class="code-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <div class="code-tabs" role="tablist" aria-label="Developer profile views">
+                <button type="button" class="code-tab active" role="tab" aria-selected="true" data-tab="developer">developer.py</button>
+                <button type="button" class="code-tab" role="tab" aria-selected="false" data-tab="stack">stack.json</button>
+                <button type="button" class="code-tab" role="tab" aria-selected="false" data-tab="status">status.sh</button>
+              </div>
+            </div>
+
+            <div class="code-card-body">
+              <pre class="code-panel active" id="tab-developer" role="tabpanel"><code><span class="ln">01</span><span class="kw">class</span> <span class="cls">FullStackDeveloper</span>:
+<span class="ln">02</span>    <span class="kw">def</span> <span class="fn">__init__</span>(<span class="self">self</span>):
+<span class="ln">03</span>        <span class="self">self</span>.name <span class="op">=</span> <span class="str">"Mogurla Devender"</span>
+<span class="ln">04</span>        <span class="self">self</span>.location <span class="op">=</span> <span class="str">"Telangana, India"</span>
+<span class="ln">05</span>        <span class="self">self</span>.role <span class="op">=</span> <span class="str">"Python Full Stack Intern"</span>
+<span class="ln">06</span>        <span class="self">self</span>.core_stack <span class="op">=</span> [
+<span class="ln">07</span>            <span class="str">"Python"</span>, <span class="str">"Flask"</span>,
+<span class="ln">08</span>            <span class="str">"React.js"</span>, <span class="str">"MySQL"</span>
+<span class="ln">09</span>        ]
+<span class="ln">10</span>
+<span class="ln">11</span>    <span class="kw">def</span> <span class="fn">build</span>(<span class="self">self</span>):
+<span class="ln">12</span>        <span class="kw">return</span> <span class="str">"Reliable, scalable web apps"</span><span class="cursor">▌</span></code></pre>
+
+              <pre class="code-panel" id="tab-stack" role="tabpanel" hidden><code><span class="ln">01</span>{
+<span class="ln">02</span>  <span class="key">"languages"</span>: [<span class="str">"Python"</span>, <span class="str">"JavaScript"</span>, <span class="str">"PHP"</span>],
+<span class="ln">03</span>  <span class="key">"frontend"</span>: [<span class="str">"React.js"</span>, <span class="str">"Redux"</span>, <span class="str">"Bootstrap"</span>],
+<span class="ln">04</span>  <span class="key">"backend"</span>: [<span class="str">"Flask"</span>, <span class="str">"Node.js"</span>, <span class="str">"Express.js"</span>],
+<span class="ln">05</span>  <span class="key">"databases"</span>: [<span class="str">"MySQL"</span>, <span class="str">"PostgreSQL"</span>, <span class="str">"MongoDB"</span>],
+<span class="ln">06</span>  <span class="key">"apis"</span>: <span class="str">"RESTful Design &amp; Integration"</span>,
+<span class="ln">07</span>  <span class="key">"tools"</span>: [<span class="str">"Git"</span>, <span class="str">"GitHub"</span>, <span class="str">"Postman"</span>, <span class="str">"VS Code"</span>],
+<span class="ln">08</span>  <span class="key">"status"</span>: <span class="str">"open_to_opportunities"</span>
+<span class="ln">09</span>}</code></pre>
+
+              <pre class="code-panel" id="tab-status" role="tabpanel" hidden><code><span class="ln">01</span><span class="cmt"># Current profile summary</span>
+<span class="ln">02</span><span class="prompt">$</span> whoami
+<span class="ln">03</span><span class="out">devender -- btech-cse-2025</span>
+<span class="ln">04</span>
+<span class="ln">05</span><span class="prompt">$</span> cat current_role.txt
+<span class="ln">06</span><span class="out">Python Full Stack Intern @ Codegnan</span>
+<span class="ln">07</span><span class="out">June 2026 - Present | Hyderabad (Remote)</span>
+<span class="ln">08</span>
+<span class="ln">09</span><span class="prompt">$</span> echo $AVAILABILITY
+<span class="ln">10</span><span class="out ok">✓ Ready for Entry-Level Full Stack / Python Roles</span></code></pre>
+            </div>
+
+            <div class="code-card-footer">
+              <span><span class="mini-dot"></span> Hyderabad, India</span>
+              <span>17.3850° N, 78.4867° E</span>
+              <span>UTF-8</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Highlights Strip -->
+      <div class="container">
+        <div class="stats-strip">
+          <div class="stat-item">
+            <span class="stat-value">5</span>
+            <span class="stat-label">Full Stack &amp; Backend Projects</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">Python + React</span>
+            <span class="stat-label">Primary Engineering Stack</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">Codegnan</span>
+            <span class="stat-label">Active Full Stack Internship</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">B.Tech CSE</span>
+            <span class="stat-label">Class of 2025 Graduate</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section class="section-padding" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">01 &mdash; Selected Work</p>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-desc">
+              End-to-end applications across enterprise portals, e-commerce, machine learning, and RESTful APIs.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All <span>5</span></button>
+            <button type="button" class="filter-btn" data-filter="fullstack">Full Stack <span>3</span></button>
+            <button type="button" class="filter-btn" data-filter="ml">Python &amp; ML <span>1</span></button>
+            <button type="button" class="filter-btn" data-filter="backend">Backend APIs <span>1</span></button>
+          </div>
+        </div>
+
+        <!-- Flagship Project Spotlight (rendered inside grid container for filtering) -->
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Cards populated cleanly from JavaScript for maintainability -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section class="section-padding section-alt" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">02 &mdash; Technical Toolkit</p>
+            <h2 class="section-title">Skills &amp; Technologies</h2>
+            <p class="section-desc">
+              Core languages, frameworks, databases, and engineering concepts used across my projects and internship.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">{ }</span>
+              <h3>Languages</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip">Python</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">PHP</span>
+              <span class="chip">SQL</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Frontend Development</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip">React.js</span>
+              <span class="chip">Redux</span>
+              <span class="chip">React Router</span>
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+              <span class="chip">Bootstrap</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">API</span>
+              <h3>Backend Development</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip">Flask</span>
+              <span class="chip">REST APIs</span>
+              <span class="chip">CRUD Operations</span>
+              <span class="chip">Node.js</span>
+              <span class="chip">Express.js</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">DB</span>
+              <h3>Databases</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip">MySQL</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">MongoDB</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">fn</span>
+              <h3>Core Concepts</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip">OOP</span>
+              <span class="chip">Exception Handling</span>
+              <span class="chip">Database Connectivity</span>
+              <span class="chip">Debugging</span>
+              <span class="chip">Data Structures</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">git</span>
+              <h3>Developer Tools</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">Postman</span>
+              <span class="chip">VS Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE ==================== -->
+    <section class="section-padding" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">03 &mdash; Experience</p>
+            <h2 class="section-title">Practical Experience</h2>
+            <p class="section-desc">
+              Hands-on software development building full stack features, databases, and API integrations.
+            </p>
+          </div>
+        </div>
+
+        <article class="exp-card">
+          <div class="exp-header">
+            <div>
+              <div class="exp-badge-row">
+                <span class="live-badge"><span class="status-dot" aria-hidden="true"></span> Current Internship</span>
+                <span class="meta-tag">Remote &middot; Hyderabad, India</span>
+              </div>
+              <h3 class="exp-role">Python Full Stack Intern</h3>
+              <p class="exp-company">Codegnan</p>
+            </div>
+            <span class="exp-date">June 2026 &ndash; Present</span>
+          </div>
+
+          <ul class="exp-list">
+            <li>Develop Python applications using modular functions and object-oriented programming principles.</li>
+            <li>Build frontend interfaces and backend application logic with database connectivity and full CRUD workflows.</li>
+            <li>Write structured SQL queries to retrieve, insert, update, and delete relational application records.</li>
+            <li>Work with REST APIs, debug functionality, and implement exception handling to improve application reliability.</li>
+            <li>Manage source code history and collaborative project changes using Git and GitHub.</li>
+          </ul>
+
+          <div class="exp-tags">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Flask</span>
+            <span class="tech-tag">React.js</span>
+            <span class="tech-tag">MySQL</span>
+            <span class="tech-tag">REST APIs</span>
+            <span class="tech-tag">Git &amp; GitHub</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION & CERTIFICATIONS ==================== -->
+    <section class="section-padding section-alt" id="background">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">04 &mdash; Background</p>
+            <h2 class="section-title">Education, Certifications &amp; Achievements</h2>
+            <p class="section-desc">
+              Academic foundation, verified technical modules, and problem-solving credentials.
+            </p>
+          </div>
+        </div>
+
+        <div class="background-grid">
+          <!-- Education Column -->
+          <div class="panel">
+            <h3 class="panel-title">Education</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot active" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-date">2021 &ndash; 2025</span>
+                    <span class="score-pill">61%</span>
+                  </div>
+                  <h4>B.Tech in Computer Science and Engineering</h4>
+                  <p>Brilliant Institute of Technology</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-date">2019 &ndash; 2020</span>
+                    <span class="score-pill">65%</span>
+                  </div>
+                  <h4>Intermediate (MPC)</h4>
+                  <p>Vidwan Intermediate College</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-date">2018 &ndash; 2019</span>
+                    <span class="score-pill">93%</span>
+                  </div>
+                  <h4>Secondary School Certificate (SSC)</h4>
+                  <p>Vagdevi Vidyalayam</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications & Achievements Column -->
+          <div class="stack-col">
+            <div class="panel">
+              <h3 class="panel-title">Certifications</h3>
+              <ul class="cert-list">
+                <li>
+                  <span class="cert-icon" aria-hidden="true">Py</span>
+                  <div>
+                    <strong>Python Module Certificate</strong>
+                    <span>Codegnan</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="cert-icon" aria-hidden="true">SQL</span>
+                  <div>
+                    <strong>MySQL Module Certificate</strong>
+                    <span>Codegnan</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="cert-icon" aria-hidden="true">SS</span>
+                  <div>
+                    <strong>Soft Skills Module Certificate</strong>
+                    <span>Codegnan</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="panel">
+              <h3 class="panel-title">Achievements &amp; Coding Profiles</h3>
+              <ul class="cert-list">
+                <li>
+                  <span class="cert-icon accent" aria-hidden="true">HR</span>
+                  <div>
+                    <strong>HackerRank Badges</strong>
+                    <span>Problem Solving &amp; Python</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="cert-icon accent" aria-hidden="true">LC</span>
+                  <div>
+                    <strong>LeetCode Problem Solving</strong>
+                    <a href="https://leetcode.com/u/Devender1/" target="_blank" rel="noopener noreferrer" class="inline-link">
+                      leetcode.com/u/Devender1 ↗
+                    </a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section-padding" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">05 &mdash; Contact</p>
+            <h2 class="section-title">Let&rsquo;s Work Together</h2>
+            <p class="section-desc">
+              Looking for an entry-level Full Stack Developer or Python Developer? Reach out directly &mdash; I respond promptly.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card contact-cta">
+            <span class="status-pill compact">
+              <span class="status-dot" aria-hidden="true"></span>
+              Available for full-time roles &amp; internships
+            </span>
+            <h3>Have an opportunity in mind?</h3>
+            <p>
+              I&rsquo;m actively seeking Python Developer and Full Stack Developer roles where I can contribute to production web apps, APIs, and relational databases.
+            </p>
+
+            <form class="quick-form" id="contactForm">
+              <div class="form-row">
+                <input type="text" id="senderName" placeholder="Your name" required />
+                <input type="email" id="senderEmail" placeholder="Your email" required />
+              </div>
+              <textarea id="senderMessage" rows="3" placeholder="Tell me about the role or project..." required></textarea>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">
+                  Open Email Draft
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+                <button type="button" class="btn btn-secondary" data-copy="devender8008277974@gmail.com">
+                  Copy Email
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div class="contact-links">
+            <a href="mailto:devender8008277974@gmail.com" class="contact-item">
+              <span class="contact-icon" aria-hidden="true">@</span>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">devender8008277974@gmail.com</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a href="tel:+916301135101" class="contact-item">
+              <span class="contact-icon" aria-hidden="true">☏</span>
+              <div>
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91 6301135101</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a href="https://github.com/DevenderMogurla" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-icon" aria-hidden="true">GH</span>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/DevenderMogurla</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/devender-mogurla-901163416/" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-icon" aria-hidden="true">in</span>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">Mogurla Devender</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a href="https://leetcode.com/u/Devender1/" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-icon" aria-hidden="true">&lt;&gt;</span>
+              <div>
+                <span class="contact-label">LeetCode</span>
+                <span class="contact-value">leetcode.com/u/Devender1</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Mogurla Devender</strong> &middot; Full Stack &amp; Python Developer
+      </div>
+      <div class="footer-links">
+        <button type="button" class="footer-btn" data-open-resume>Resume</button>
+        <a href="https://github.com/DevenderMogurla" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/devender-mogurla-901163416/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Mogurla Devender</p>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="meta-tag" id="modalCategory">Full Stack</span>
+          <h3 id="modalTitle">Project Title</h3>
+        </div>
+        <button type="button" class="icon-btn" id="closeProjectModal" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Printable Resume Preview Modal -->
+  <div class="modal-backdrop" id="resumeModal" hidden role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+    <div class="modal-dialog modal-resume">
+      <div class="modal-header no-print">
+        <div>
+          <span class="meta-tag">ATS-Friendly Format</span>
+          <h3 id="resumeModalTitle">Resume Preview &mdash; Mogurla Devender</h3>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="printResumeBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            Print / Save PDF
+          </button>
+          <button type="button" class="icon-btn" id="closeResumeModal" aria-label="Close resume preview">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="resume-sheet" id="resumeSheet">
+        <div class="rs-header">
+          <h1>MOGURLA DEVENDER</h1>
+          <p class="rs-role">FULL STACK DEVELOPER | PYTHON DEVELOPER</p>
+          <p class="rs-contact">Telangana, India | +91 6301135101 | devender8008277974@gmail.com</p>
+          <p class="rs-links">
+            <a href="https://github.com/DevenderMogurla" target="_blank" rel="noopener noreferrer">GitHub</a> |
+            <a href="https://www.linkedin.com/in/devender-mogurla-901163416/" target="_blank" rel="noopener noreferrer">LinkedIn</a> |
+            <a href="https://leetcode.com/u/Devender1/" target="_blank" rel="noopener noreferrer">LeetCode</a> |
+            <a href="https://devender-portfolio-7skz.vercel.app/" target="_blank" rel="noopener noreferrer">Portfolio</a>
+          </p>
+        </div>
+
+        <div class="rs-section">
+          <h2>Professional Summary</h2>
+          <p>Full Stack Developer and Computer Science graduate with hands-on project experience in Python, Flask, React.js, JavaScript, MySQL and REST API development. Built e-commerce and manufacturing management applications featuring database integration, authentication, CRUD operations and business workflow management. Experienced in developing frontend interfaces, backend logic and relational database operations. Seeking an entry-level Full Stack Developer or Python Developer position to contribute to reliable, maintainable web applications.</p>
+        </div>
+
+        <div class="rs-section">
+          <h2>Technical Skills</h2>
+          <p><strong>Programming Languages:</strong> Python, JavaScript, PHP</p>
+          <p><strong>Frontend Development:</strong> React.js, HTML, CSS, Bootstrap, Redux, React Router</p>
+          <p><strong>Backend Development:</strong> Flask, REST APIs, CRUD Operations, Node.js, Express.js</p>
+          <p><strong>Databases:</strong> MySQL, PostgreSQL, MongoDB, SQL</p>
+          <p><strong>Programming Concepts:</strong> Object-Oriented Programming, Exception Handling, Database Connectivity, Debugging</p>
+          <p><strong>Development Tools:</strong> Git, GitHub, Postman, Visual Studio Code</p>
+        </div>
+
+        <div class="rs-section">
+          <h2>Experience</h2>
+          <div class="rs-row"><strong>Codegnan</strong> <em>June 2026 &ndash; Present</em></div>
+          <div class="rs-row"><em>Python Full Stack Intern</em> <em>Remote, Hyderabad, India</em></div>
+          <ul>
+            <li>Develop Python applications using functions, modules and object-oriented programming principles.</li>
+            <li>Build frontend interfaces and backend logic for web applications, integrating database connectivity and CRUD operations.</li>
+            <li>Write SQL queries to retrieve, insert, update and delete structured application records.</li>
+            <li>Work with REST APIs, debug application functionality and handle exceptions to improve application reliability.</li>
+            <li>Manage source code and project changes using Git and GitHub.</li>
+          </ul>
+        </div>
+
+        <div class="rs-section">
+          <h2>Projects</h2>
+          <div class="rs-row"><strong>Nexgile FactoryIQ &ndash; Manufacturing Management Portal</strong> <a href="https://github.com/DevenderMogurla" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+          <p class="rs-tech">React.js, Python, Flask, MySQL, REST APIs, JavaScript, HTML, CSS</p>
+          <ul>
+            <li>Built a full stack manufacturing management portal to centralize project tracking, work orders, inventory, quality issues, shipments, returns and document management.</li>
+            <li>Developed React.js interfaces for dashboard navigation, operational records and manufacturing workflow management.</li>
+            <li>Implemented Flask REST API endpoints to retrieve dashboard summaries and manage manufacturing records stored in MySQL.</li>
+            <li>Integrated frontend and backend components with relational database tables for projects, work orders, inventory, quality issues, shipments, RMAs and documents.</li>
+            <li>Implemented user login, session persistence and navigation flows to support portal access and operational workflows.</li>
+          </ul>
+
+          <div class="rs-row rs-gap"><strong>ShopZoneAI Pro &ndash; E-commerce Web Application</strong> <a href="https://github.com/DevenderMogurla/ShopZoneAI-Pro-full-stack-Project/tree/main/ShopZoneAI_Pro" target="_blank" rel="noopener noreferrer">Source Code</a></div>
+          <p class="rs-tech">Python, Flask, MySQL, HTML, CSS, JavaScript</p>
+          <ul>
+            <li>Built an e-commerce web application using Flask and MySQL to manage products, users, shopping carts and orders.</li>
+            <li>Implemented user authentication, product management and CRUD operations to support core shopping workflows.</li>
+            <li>Integrated MySQL with backend application logic to store, retrieve and manage product and order information.</li>
+            <li>Developed shopping cart management and order-processing functionality using database-backed workflows.</li>
+          </ul>
+        </div>
+
+        <div class="rs-section">
+          <h2>Education</h2>
+          <div class="rs-row"><strong>Brilliant Institute of Technology</strong> <em>2021 &ndash; 2025</em></div>
+          <div class="rs-row"><span>B.Tech in Computer Science and Engineering</span> <span>61%</span></div>
+          <div class="rs-row rs-gap-sm"><strong>Vidwan Intermediate College</strong> <em>2019 &ndash; 2020</em></div>
+          <div class="rs-row"><span>Intermediate (MPC)</span> <span>65%</span></div>
+          <div class="rs-row rs-gap-sm"><strong>Vagdevi Vidyalayam</strong> <em>2018 &ndash; 2019</em></div>
+          <div class="rs-row"><span>SSC</span> <span>93%</span></div>
+        </div>
+
+        <div class="rs-section">
+          <h2>Certifications</h2>
+          <ul>
+            <li>Python Module Certificate &ndash; Codegnan</li>
+            <li>MySQL Module Certificate &ndash; Codegnan</li>
+            <li>Soft Skills Module Certificate &ndash; Codegnan</li>
+          </ul>
+        </div>
+
+        <div class="rs-section">
+          <h2>Achievements &amp; Activities</h2>
+          <ul>
+            <li>Earned HackerRank badges in Problem Solving and Python.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
